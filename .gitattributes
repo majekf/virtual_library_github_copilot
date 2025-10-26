@@ -1,0 +1,58 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# The above will handle most files NOT found below
+# These files are text and should be normalized (Convert crlf => lf)
+*.css           text diff=css
+*.df            text
+*.htm           text diff=html
+*.html          text diff=html
+*.js            text
+*.jsx           text
+*.json          text
+*.less          text
+*.md            text diff=markdown
+*.php           text diff=php
+*.pl            text
+*.py            text diff=python
+*.rb            text diff=ruby
+*.sass          text
+*.scm           text
+*.scss          text diff=css
+*.sh            text eol=lf
+*.sql           text
+*.styl          text
+*.tag           text
+*.ts            text
+*.tsx           text
+*.xml           text
+*.xhtml         text diff=html
+
+# These files are binary and should be left untouched
+# (binary is a macro for -text -diff)
+*.png           binary
+*.jpg           binary
+*.jpeg          binary
+*.gif           binary
+*.ico           binary
+*.mov           binary
+*.mp4           binary
+*.mp3           binary
+*.flv           binary
+*.fla           binary
+*.swf           binary
+*.gz            binary
+*.zip           binary
+*.7z            binary
+*.ttf           binary
+*.eot           binary
+*.woff          binary
+*.woff2         binary
+*.pyc           binary
+*.pdf           binary
+*.glb           binary
+*.gltf          text
+*.hdr           binary
+*.exr           binary
+*.ktx2          binary
+*.basis         binary
